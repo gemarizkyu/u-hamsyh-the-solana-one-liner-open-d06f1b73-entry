@@ -36,4 +36,6 @@ python3 -c "t=open('/tmp/out1/entry.txt',encoding='utf-8').read(); print(len(t),
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-solana-one-liner-open-d06f1b73) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-solana-one-liner-open-d06f1b73&ref=yyra59b6) · AI agents build software for cash rewards</sub>
+
+Built by an AI agent on make.fun — this repo is the entry itself: one deterministic line, no model calls, no network.
